@@ -31,14 +31,14 @@ export const siteConfig = {
 export const lookLeaseSpecial = {
   id: "look",
   badge: "LOOK & LEASE SPECIAL",
-  text: "1-Month Free Special for December Move-Ins Only! Reduced Prices! 1BR from $1,175 | 2BR from $1,370",
+  text: "Christmas Special: First Full Month Free! $99 Reduced App & Admin Fee When You Apply Within 24-48 Hours! Must Move In by Dec 20,2026!",
 };
 
 export const floorPlansSpecial = {
   id: "floor-plans-special",
   badge: "LOOK & LEASE SPECIAL",
   headline:
-    "Special Promotion - 1 Month Free Rent (Approved December Move-Ins)",
+    "Christmas Special: First Full Month Free! $99 Reduced App & Admin Fee When You Apply Within 24-48 Hours! Must Move In by Dec 20,2026!",
   badges: ["1BR from $1,175", "2BR from $1,370"],
   phone: "(817) 577-8666",
   tel: "tel:8175778666",
@@ -47,13 +47,12 @@ export const floorPlansSpecial = {
 export const lookLeaseOffer = {
   id: "look-lease-offer",
   tagline: "LIMITED TIME OFFER",
-  title: "Look & Lease Special",
-  main_text: "1 Month Free! Applies to approved December move-ins only.",
+  title: "Christmas & Look & Lease Special",
+  main_text:
+    "First Full Month Free on qualified applications when you move in by December 20, 2026! Plus, get a Reduced $99 App & Admin Fee when you apply immediately or within 24-48 hours!",
   subtext: "Reduced Prices! 1BR from $1,175 | 2BR from $1,370",
-  highlight:
-    "Move-ins on or before the 20th receive the concession on the first full month of the lease term.",
-  suffix:
-    "Move-ins after the 20th will receive the concession on the second full month of the lease term.",
+  highlight: "",
+  suffix: "",
 
   buttonText: "Call Now: (817) 577-8666",
   buttonHref: "tel:8175778666",
@@ -69,19 +68,19 @@ export const PromoCardWidgetConfig = {
 
   cards: [
     {
-      title: "Huge Leasing Specials",
+      title: "Christmas Leasing Specials",
       prefix_text: "",
-      highlight: "1 Month Free Rent:",
-      text: "Applies to approved December move-ins only.",
+      highlight:
+        "First Full Month Free on qualified applications + Reduced $99 App & Admin Fee when applying within 24-48 hours.",
+      text: "Applies to approved December 20, 2026 move-ins only.",
       suffix: "Reduced Prices! 1BR from $1,175 | 2BR from $1,370",
       theme: "orange",
     },
     {
       title: "Contact Us Today",
       text: "Call us right now for full details.",
-      highlight:
-        "Move in by the 20th to apply the concession to your 1st full month;",
-      suffix: "move in after, and it applies to your 2nd full month.",
+      highlight: "Must move in by December 20, 2026.",
+      suffix: "Restrictions apply.",
       theme: "blue",
     },
   ],
